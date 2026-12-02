@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b35">
+  <title>کافه چلیکات | منو</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="#">
+      <span class="brand-mark">چ</span>
+      <span>چلیکات<small>COFFEE & MORE</small></span>
+    </a>
+
+    <nav class="main-nav" aria-label="ناوبری اصلی">
+      <a href="#menu">منو</a>
+      <a href="#special">پیشنهاد ویژه</a>
+      <a href="#about">درباره ما</a>
+      <a href="#contact">تماس</a>
+    </nav>
+
+    <a class="header-cta" href="#menu">منوی کافه <span>↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> GOOD COFFEE, GOOD MOOD</p>
+        <h1>روزت رو<br>با <span>قهوه</span><br>شروع کن.</h1>
+        <p class="hero-description">
+          نوشیدنی دلخواهت، یک جای دنج و کمی وقت برای خودت.
+        </p>
+        <a class="hero-button" href="#menu">دیدن منو <span>↓</span></a>
+      </div>
+
+      <div class="hero-art" aria-label="طرح گرافیکی فنجان قهوه">
+        <div class="art-circle"></div>
+        <div class="art-sun">✳</div>
+        <div class="coffee-cup"><span></span></div>
+        <div class="art-label">FRESH<br>COFFEE<br>ALL DAY</div>
+        <div class="art-number">№ 08</div>
+      </div>
+
+      <div class="hero-foot">
+        <span>قهوهٔ تازه، هر روز</span>
+        <span>هر روز · ۸ صبح تا ۱۰ شب</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>TAKE A LITTLE BREAK</span><i>✳</i>
+        <span>قهوهٔ تازه دم</span><i>✳</i>
+        <span>GOOD MOOD ONLY</span><i>✳</i>
+        <span>TAKE A LITTLE BREAK</span><i>✳</i>
+        <span>قهوهٔ تازه دم</span><i>✳</i>
+        <span>GOOD MOOD ONLY</span><i>✳</i>
+      </div>
+    </div>
+
+    <section class="menu-section wrap" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">از اینجا انتخاب کن</p>
+          <h2>منوی <span>چلیکات</span></h2>
+        </div>
+        <p class="section-note">
+          قیمت‌ها به هزار تومان هستند؛ مثلاً 230T یعنی ۲۳۰ هزار تومان.
+        </p>
+      </div>
+
+      <div class="menu-tools">
+        <div class="filters" role="group" aria-label="فیلتر دسته‌بندی منو">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">همه</button>
+          <button class="filter-button" type="button" data-filter="hot" aria-pressed="false">قهوه گرم</button>
+          <button class="filter-button" type="button" data-filter="cold" aria-pressed="false">نوشیدنی سرد</button>
+          <button class="filter-button" type="button" data-filter="tea" aria-pressed="false">چای و ماچا</button>
+          <button class="filter-button" type="button" data-filter="sweet" aria-pressed="false">شیرینی</button>
+        </div>
+
+        <label class="search-box">
+          <span class="visually-hidden">جست‌وجو در منو</span>
+          <input id="menuSearch" type="search" placeholder="جست‌وجو در منو...">
+          <span aria-hidden="true">⌕</span>
+        </label>
+      </div>
+
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      <p class="empty-message" id="emptyMessage" hidden>
+        موردی پیدا نشد؛ عبارت دیگری را امتحان کنید.
+      </p>
+    </section>
+
+    <section class="special-section wrap" id="special">
+      <div class="special-sticker">TODAY'S<br>MOOD</div>
+      <div>
+        <p class="eyebrow">پیشنهاد کافه چلیکات</p>
+        <h2>آیس لاته<br>+ کوکی شکلاتی</h2>
+      </div>
+      <div class="special-price">
+        <span>با هم فقط</span>
+        <strong>290T</strong>
+      </div>
+    </section>
+
+    <section class="about-section wrap" id="about">
+      <span class="about-star" aria-hidden="true">✳</span>
+      <p class="eyebrow">یک گوشه برای خودت</p>
+      <h2>مکث کن.<br><span>قهوه‌ات</span> آماده‌ست.</h2>
+      <p>دانه‌های تازه، شیرینی روز و فضایی ساده برای قرارهای کوتاه و طولانی.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap" id="contact">
+    <a class="brand footer-brand" href="#">
+      <span class="brand-mark">چ</span>
+      <span>چلیکات<small>COFFEE & MORE</small></span>
+    </a>
+    <span>آدرس کافه را اینجا وارد کنید</span>
+    <a href="tel:+982100000000">۰۲۱-۰۰۰۰-۰۰۰۰</a>
+    <span>هر روز، ۸:۰۰ تا ۲۲:۰۰</span>
+  </footer>
+</body>
+</html>
